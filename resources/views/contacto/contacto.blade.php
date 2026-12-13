@@ -1,58 +1,146 @@
 @extends('home')
 
 @section('content')
-    <h2 class="text-center text-3xl font-bold text-gray-800 mb-8">Contactame</h2>
-    <p class="text-center text-gray-600 mb-8">
-        Si tenés alguna pregunta, duda o simplemente querés ponerte en contacto, no dudes en comunicarte conmigo a través de los siguientes medios.
-    </p>
-    <p class="text-center text-gray-600 mb-8">
-        Atención particular, Consultar prepagas.
-    </p>
-    {{-- GALERIA CARDS --}}
-    <div class="flex justify-around flex-wrap">
-        {{-- MAIL --}}
-        <div class="flex justify-center bg-white shadow-md rounded-lg p-6 w-96 mb-4 lg:mb-4">
-            <div class="flex flex-col text-center lg:flex-row items-center">
-                <svg class="h-8 w-8 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                </svg>
-                <div>
-                    <h3 class="text-lg font-bold text-gray-800 my-1">Mail</h3>
-                    <a class="break-all" href="mailto:fbcroce.endocrino@gmail.com">fbcroce.endocrino@gmail.com</a>
-                </div>
-            </div>
+<div class="mx-auto max-w-5xl">
+
+    {{-- ENCABEZADO --}}
+    <div class="mb-10 text-center">
+        <p class="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-color_principal">Contacto</p>
+        <h2 class="mb-3 text-3xl font-bold text-color_tipografia md:text-4xl">Hablemos</h2>
+        <p class="mx-auto max-w-2xl text-gray-600">
+            Si tenés alguna duda o querés coordinar una consulta, elegí el canal que te resulte más cómodo.
+        </p>
+        <div class="mt-5 flex flex-wrap justify-center gap-2 text-xs font-medium text-color_tipografia">
+            <span class="rounded-full border border-color_principal/20 bg-color_fondo/60 px-3 py-1">Atención presencial en Barracas (CABA)</span>
+            <span class="rounded-full border border-color_principal/20 bg-color_fondo/60 px-3 py-1">Virtual para todo el país</span>
+            <span class="rounded-full border border-color_principal/20 bg-color_fondo/60 px-3 py-1">Atención particular · consultar prepagas</span>
         </div>
-        {{-- FIN MAIL --}}
-        {{-- INSTAGRAM --}}
-        <div class="flex justify-center bg-white shadow-md rounded-lg p-6 w-96 mb-4 lg:mb-4">
-            <div class="flex flex-col text-center lg:flex-row items-center">
-                <svg class="flex  h-8 w-8 text-gray-600" fill="#4b5563"  width="8" height="8" viewBox="0 0 551.034 551.034" >
-                    <path class="logo" fill:"#4b5563" id="XMLID_17_" d="M386.878,0H164.156C73.64,0,0,73.64,0,164.156v222.722 c0,90.516,73.64,164.156,164.156,164.156h222.722c90.516,0,164.156-73.64,164.156-164.156V164.156 C551.033,73.64,477.393,0,386.878,0z M495.6,386.878c0,60.045-48.677,108.722-108.722,108.722H164.156 c-60.045,0-108.722-48.677-108.722-108.722V164.156c0-60.046,48.677-108.722,108.722-108.722h222.722 c60.045,0,108.722,48.676,108.722,108.722L495.6,386.878L495.6,386.878z"/>
-                    <path id="XMLID_81_" fill="#4b5563" d="M275.517,133C196.933,133,133,196.933,133,275.516 s63.933,142.517,142.517,142.517S418.034,354.1,418.034,275.516S354.101,133,275.517,133z M275.517,362.6 c-48.095,0-87.083-38.988-87.083-87.083s38.989-87.083,87.083-87.083c48.095,0,87.083,38.988,87.083,87.083 C362.6,323.611,323.611,362.6,275.517,362.6z"/>
-                    <circle id="XMLID_83_" fill="#4b5563" cx="418.306" cy="134.072" r="34.149"/>
-                </svg>
-                <div>
-                    <h3 class="text-lg font-bold text-gray-800 my-1">Instagram</h3>
-                    <a class="break-all" href="https://www.instagram.com/fbcroce.endocrino/">@fbcroce.endocrino</a>
-                </div>
-            </div>
-        </div>
-        {{-- FIN INSTAGRAM --}}
-        {{-- LINKEDIN --}}
-        <div class="flex justify-center bg-white shadow-md rounded-lg p-6 w-96 mb-4 lg:mb-4">
-            <div class="flex flex-col text-center lg:flex-row items-center">
-                <svg class="flex  h-8 w-8 text-gray-600"  viewBox="0 0 48 48">
-                    <g stroke="none"  fill="none" fill-rule="evenodd">
-                        <path fill="#4b5563" d="M20.9716667,33.5527338 L25.001,33.5527338 L25.001,27.1328007 C25.001,25.439485 25.3213333,23.7988354 27.4206667,23.7988354 C29.491,23.7988354 29.517,25.7351486 29.517,27.2404662 L29.517,33.5527338 L33.5506667,33.5527338 L33.5506667,26.4341413 C33.5506667,22.9381777 32.796,20.2505391 28.711,20.2505391 C26.7483333,20.2505391 25.432,21.3265278 24.8943333,22.3471839 L24.839,22.3471839 L24.839,20.5725357 L20.9716667,20.5725357 L20.9716667,33.5527338 Z M16.423,14.1202696 C15.1273333,14.1202696 14.0823333,15.1682587 14.0823333,16.4595785 C14.0823333,17.7508984 15.1273333,18.7992208 16.423,18.7992208 C17.7133333,18.7992208 18.761,17.7508984 18.761,16.4595785 C18.761,15.1682587 17.7133333,14.1202696 16.423,14.1202696 L16.423,14.1202696 Z M14.4026667,33.5527338 L18.4406667,33.5527338 L18.4406667,20.5725357 L14.4026667,20.5725357 L14.4026667,33.5527338 Z M9.76633333,40 C8.79033333,40 8,39.2090082 8,38.2336851 L8,9.76631493 C8,8.79065843 8.79033333,8 9.76633333,8 L38.234,8 C39.2093333,8 40,8.79065843 40,9.76631493 L40,38.2336851 C40,39.2090082 39.2093333,40 38.234,40 L9.76633333,40 Z" ></path>
-                    </g>
-                </svg>
-                <div>
-                    <h3 class="text-lg font-bold text-gray-800 my-1">Linkedin</h3>
-                    <a class="break-all" href="https://www.linkedin.com/in/florencia-bel%C3%A9n-croce-8315701b8/">Florencia Croce</a>
-                </div>
-            </div>
-        </div>
-        {{-- FIN LINKEDIN --}}
     </div>
-    {{-- END GALERIA CARDS --}}
+
+    <div class="grid gap-6 lg:grid-cols-[minmax(0,1fr)_340px]">
+
+        {{-- CANALES --}}
+        <div class="grid gap-4 sm:grid-cols-2">
+
+            {{-- MAIL (principal) --}}
+            <div class="rounded-2xl bg-color_principal p-6 text-white sm:col-span-2">
+                <div class="flex items-start gap-4">
+                    <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/15">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                        </svg>
+                    </span>
+
+                    <div class="min-w-0 flex-1">
+                        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-white/70">Escribime</p>
+                        <h3 class="mt-1 text-xl font-semibold">Consultas y turnos</h3>
+                        <p class="mt-1 text-sm text-white/80">El medio más directo para coordinar una consulta.</p>
+                        <p class="mt-3 break-words text-sm font-medium sm:text-base">fbcroce.endocrino@gmail.com</p>
+
+                        <div class="mt-5 flex flex-wrap gap-3">
+                            <a href="mailto:fbcroce.endocrino@gmail.com"
+                               class="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-color_principal transition hover:bg-color_fondo focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-color_principal">
+                                Escribir mail
+                                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                                </svg>
+                            </a>
+                            <button type="button"
+                                    id="copyEmail"
+                                    data-email="fbcroce.endocrino@gmail.com"
+                                    class="inline-flex items-center gap-2 rounded-full border border-white/40 px-5 py-2.5 text-sm font-medium text-white transition hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-color_principal">
+                                Copiar dirección
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            {{-- INSTAGRAM --}}
+            <a href="https://www.instagram.com/fbcroce.endocrino/"
+               target="_blank" rel="noopener"
+               class="group flex flex-col rounded-2xl border border-color_principal/15 bg-color_fondo/40 p-5 transition hover:border-color_principal/40 hover:shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-color_principal focus-visible:ring-offset-2">
+                <div class="mb-3 flex items-center justify-between">
+                    <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-color_principal/10 text-color_principal">
+                        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <rect x="3" y="3" width="18" height="18" rx="5" />
+                            <circle cx="12" cy="12" r="4" />
+                            <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
+                        </svg>
+                    </span>
+                    <svg class="h-4 w-4 text-color_principal transition group-hover:translate-x-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                    </svg>
+                </div>
+                <h3 class="font-semibold text-color_tipografia">Instagram</h3>
+                <p class="mt-1 text-sm font-medium text-color_principal">@fbcroce.endocrino</p>
+                <p class="mt-2 text-sm text-gray-600">Contenido sobre endocrinología, osteología y salud hormonal.</p>
+            </a>
+
+            {{-- LINKEDIN --}}
+            <a href="https://www.linkedin.com/in/florencia-bel%C3%A9n-croce-8315701b8/"
+               target="_blank" rel="noopener"
+               class="group flex flex-col rounded-2xl border border-color_principal/15 bg-color_fondo/40 p-5 transition hover:border-color_principal/40 hover:shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-color_principal focus-visible:ring-offset-2">
+                <div class="mb-3 flex items-center justify-between">
+                    <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-color_principal/10 text-color_principal">
+                        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6.5 9.5v8m0-11.5v.01M11 17.5v-4.75a2.75 2.75 0 0 1 5.5 0v4.75M11 9.5v8" />
+                        </svg>
+                    </span>
+                    <svg class="h-4 w-4 text-color_principal transition group-hover:translate-x-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                    </svg>
+                </div>
+                <h3 class="font-semibold text-color_tipografia">LinkedIn</h3>
+                <p class="mt-1 text-sm font-medium text-color_principal">Florencia Croce</p>
+                <p class="mt-2 text-sm text-gray-600">Trayectoria profesional y actividad académica.</p>
+            </a>
+        </div>
+
+        {{-- CONSULTORIO --}}
+        <aside class="flex flex-col rounded-2xl border border-color_principal/15 bg-color_fondo/40 p-6">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-color_principal">Consultorio</p>
+            <h3 class="mt-1 text-lg font-bold text-color_tipografia">Atención presencial</h3>
+
+            <p class="mt-4 text-sm leading-relaxed text-gray-600">
+                Bolívar 1740<br>
+                Planta Baja "E"<br>
+                Barracas, CABA
+            </p>
+
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Bol%C3%ADvar%201740%2C%20Barracas%2C%20CABA"
+               target="_blank" rel="noopener"
+               class="mt-4 inline-flex w-fit items-center gap-2 rounded-full border border-color_principal/30 px-4 py-2 text-sm font-medium text-color_principal transition hover:bg-color_principal/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-color_principal focus-visible:ring-offset-2">
+                Ver en Google Maps
+                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H18m0 0v4.5M18 6l-6.75 6.75M6.75 6.75h3.75M6.75 6.75v10.5h10.5v-3.75" />
+                </svg>
+            </a>
+
+            <div class="mt-6 space-y-3 border-t border-color_principal/15 pt-4 text-sm text-gray-600">
+                <p><span class="font-medium text-color_tipografia">Modalidad:</span> presencial y virtual.</p>
+                <p><span class="font-medium text-color_tipografia">Cobertura:</span> atención particular, consultar prepagas.</p>
+            </div>
+        </aside>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const copyButton = document.getElementById('copyEmail');
+        if (!copyButton) return;
+
+        copyButton.addEventListener('click', async () => {
+            try {
+                await navigator.clipboard.writeText(copyButton.dataset.email);
+                copyButton.textContent = '¡Dirección copiada!';
+                setTimeout(() => {
+                    copyButton.textContent = 'Copiar dirección';
+                }, 2000);
+            } catch (error) {
+                window.location.href = 'mailto:' + copyButton.dataset.email;
+            }
+        });
+    });
+</script>
 @endsection

@@ -28,3 +28,7 @@ Route::get('/contacto', function (){
 Route::get('/servicios', function (){
     return view("servicios.servicios");
 })->name('servicios');
+
+Route::get('/participaciones', function (){
+    return view("participaciones.participaciones");
+})->name('participaciones');

@@ -6,6 +6,7 @@
             <a href="{{ route('home') }}" class="hover:text-[#907EE9] transition">Inicio</a>
             <a href="{{ route('acerca') }}" class="hover:text-[#907EE9] transition">Acerca de</a>
             <a href="{{ route('servicios') }}" class="hover:text-[#907EE9] transition">Servicios</a>
+            <a href="{{ route('participaciones') }}" class="hover:text-[#907EE9] transition">Congresos</a>
             <a href="{{ route('contacto') }}" class="hover:text-[#907EE9] transition">Contacto</a>
         </div>
 

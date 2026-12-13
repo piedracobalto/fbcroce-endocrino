@@ -30,6 +30,10 @@
                    class="transition {{ Route::currentRouteName() == 'servicios' ? 'text-yellow-300 font-semibold' : 'text-white hover:text-yellow-200' }}">
                    Servicios
                 </a>
+                <a href="{{ route('participaciones') }}"
+                   class="transition {{ Route::currentRouteName() == 'participaciones' ? 'text-yellow-300 font-semibold' : 'text-white hover:text-yellow-200' }}">
+                   Congresos
+                </a>
                 <a href="{{ route('contacto') }}"
                    class="transition {{ Route::currentRouteName() == 'contacto' ? 'text-yellow-300 font-semibold' : 'text-white hover:text-yellow-200' }}">
                    Contacto
@@ -65,6 +69,10 @@
             <a href="{{ route('servicios') }}"
                class="transition {{ Route::currentRouteName() == 'servicios' ? 'text-yellow-300 font-semibold' : 'text-white hover:text-yellow-200' }}">
                Servicios
+            </a>
+            <a href="{{ route('participaciones') }}"
+               class="transition {{ Route::currentRouteName() == 'participaciones' ? 'text-yellow-300 font-semibold' : 'text-white hover:text-yellow-200' }}">
+               Congresos
             </a>
             <a href="{{ route('contacto') }}"
                class="transition {{ Route::currentRouteName() == 'contacto' ? 'text-yellow-300 font-semibold' : 'text-white hover:text-yellow-200' }}">

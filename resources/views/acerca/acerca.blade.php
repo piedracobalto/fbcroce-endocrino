@@ -40,7 +40,7 @@
             </p>
 
             <p class="mb-3 text-justify text-gray-600">
-                Soy médica egresada de la Universidad de Buenos Aires (UBA) y especialista universitaria en Endocrinología por la misma institución. Realicé mi residencia en Endocrinología y Metabolismo en la Unidad Asistencial Dr. César Milstein y la Maestría en Osteología y Metabolismo Mineral en la Universidad del Salvador (USAL).
+                Soy médica egresada de la Universidad de Buenos Aires (UBA) y especialista universitaria en Endocrinología por la misma institución. Realicé la residencia en "Endocrinología y Metabolismo" en la Unidad Asistencial Dr. César Milstein y la Maestría en Osteología y Metabolismo Mineral en la Universidad del Salvador (USAL).
             </p>
             <p class="mb-4 text-justify text-gray-600">
                 Actualmente me desempeño como médica de planta en el Hospital Ramos Mejía, en el sector de Metabolismo Fosfocálcico. Desarrollo actividad asistencial en consultorio, con atención en osteología, obesidad y endocrinología general.
@@ -100,21 +100,15 @@
             </div>
         </div>
 
-        <ol class="relative ml-3 space-y-8 border-l border-color_principal/20">
+        <div class="grid gap-4 sm:grid-cols-2">
             @foreach ($cv['experiencia'] as $item)
-                <li class="relative pl-6">
-                    <span class="absolute -left-[7px] top-2 h-3.5 w-3.5 rounded-full bg-color_principal ring-4 ring-white"></span>
-                    <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
-                        <h4 class="font-semibold text-color_tipografia">{{ $item['rol'] }}</h4>
-                        <span class="text-xs font-medium {{ $item['actual'] ? 'rounded-full bg-color_icono/25 px-3 py-0.5 text-color_tipografia' : 'text-gray-500' }}">
-                            {{ $item['periodo'] }}
-                        </span>
-                    </div>
+                <article class="flex flex-col rounded-2xl border border-color_principal/15 bg-color_fondo/40 p-5">
+                    <h4 class="font-semibold text-color_tipografia">{{ $item['rol'] }}</h4>
                     <p class="text-sm font-medium text-color_principal">{{ $item['lugar'] }}</p>
-                    <p class="mt-1 text-sm text-gray-600">{{ $item['detalle'] }}</p>
-                </li>
+                    <p class="mt-2 text-sm text-gray-600">{{ $item['detalle'] }}</p>
+                </article>
             @endforeach
-        </ol>
+        </div>
     </section>
 
     {{-- SOCIEDADES --}}

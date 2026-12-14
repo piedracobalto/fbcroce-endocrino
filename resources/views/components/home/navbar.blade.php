@@ -82,7 +82,7 @@
     </nav>
 
     <!-- Script -->
-    <script>
+    <script nonce="{{ $cspNonce }}">
         const toggleMenuBtn = document.getElementById('toggleMenu');
         const closeMenuBtn = document.getElementById('closeMenu');
         const mobileMenu = document.getElementById('mobileMenu');

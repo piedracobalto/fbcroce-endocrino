@@ -8,13 +8,11 @@
 @section('content')
 <div class="mx-auto max-w-5xl">
 
-    <div class="mb-8 text-center">
-        <p class="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-color_principal">Actividad científica</p>
-        <h2 class="mb-2 text-3xl font-bold text-color_tipografia md:text-4xl">Participaciones en congresos</h2>
-        <p class="mx-auto max-w-2xl font-medium text-color_principal">
-            Presencia científica en congresos y jornadas de endocrinología y metabolismo
-        </p>
-    </div>
+    <x-page-header
+        eyebrow="Actividad científica"
+        title="Participaciones en congresos"
+        subtitle="Presencia científica en congresos y jornadas de endocrinología y metabolismo"
+    />
 
     <div class="mb-8 flex justify-center">
         <div class="w-full max-w-lg overflow-hidden rounded-2xl">

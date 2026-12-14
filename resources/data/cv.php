@@ -54,30 +54,22 @@ return [
         [
             'rol' => 'Médica de planta',
             'lugar' => 'Hospital Ramos Mejía · Sector Metabolismo Fosfocálcico',
-            'periodo' => 'Actualidad',
             'detalle' => 'Actividad asistencial en Metabolismo Fosfocálcico.',
-            'actual' => true,
         ],
         [
             'rol' => 'Médica endocrinóloga de staff',
             'lugar' => 'IDIM',
-            'periodo' => 'Febrero de 2026 – actualidad',
             'detalle' => 'Atención en consultorio de Endocrinología.',
-            'actual' => true,
         ],
         [
             'rol' => 'Médica endocrinóloga de staff',
             'lugar' => 'OSDE',
-            'periodo' => 'Julio de 2025 – actualidad',
             'detalle' => 'Atención en consultorio de Endocrinología.',
-            'actual' => true,
         ],
         [
             'rol' => 'Médica subinvestigadora endocrinóloga',
             'lugar' => 'IDIM',
-            'periodo' => 'Julio de 2025 – actualidad',
             'detalle' => 'Equipo de investigación clínica en Endocrinología y Metabolismo Fosfocálcico.',
-            'actual' => true,
         ],
     ],
 
@@ -85,7 +77,7 @@ return [
         [
             'nombre' => 'Sociedad Argentina de Endocrinología y Metabolismo (SAEM)',
             'periodo' => '2023 – actualidad',
-            'detalle' => 'Socia titular desde mayo de 2023. Miembro del Departamento de Osteología y Metabolismo Fosfocálcico y de SAEM Joven.',
+            'detalle' => 'Socia titular desde mayo de 2023 y miembro del Departamento de Osteología y Metabolismo Fosfocálcico.',
         ],
         [
             'nombre' => 'Asociación Argentina de Osteología y Metabolismo Mineral (AAOMM)',
